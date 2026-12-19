@@ -9,16 +9,16 @@ One square 1024x1024 picture for the
 bounty on make.fun: a tiny, earnest kitchen robot dusted in flour, chef
 hat slipping over one eye and flour handprints on its round belly,
 proudly holding up a hilariously lopsided sourdough loaf almost bigger
-than itself. The picture ships as `entry.jpg`; `main.py` validates its
-size and dimensions, writes it to `/output/entry.jpg`, and writes the
+than itself. The picture ships as `entry.png`; `main.py` validates its
+size and dimensions, writes it to `/output/entry.png`, and writes the
 same bytes to standard output.
 
-![The entry picture](entry.jpg)
+![The entry picture](entry.png)
 
 ## Run it
 
 ```sh
-python3 main.py > picture.jpg
+python3 main.py > picture.png
 ```
 
 ---
